@@ -3,7 +3,7 @@
 Prototip interactiv în Figma pentru aplicația desktop **„Rezervarea pachetelor turistice”**, conceput pentru fluxul de căutare a cazării, selectare a perioadei și confirmare a rezervării[cite: 3].
 
 ## Link Figma
-- Prototip interactiv: `https://www.figma.com/design/ARCtSXHPcEwMFmVrthEnWL/Untitled?node-id=0-1&t=MYTeTkjR6LJO4MDS-1`
+- Prototip interactiv: `https://www.figma.com/design/ARCtSXHPcEwMFmVrthEnWL/Untitled?node-id=0-1&t=fXeHV8d0RotWTvKd-1`
 
 ## Specificații funcționale
 - **Ecranul `Principala` (Catalog și filtre):** căutare după destinație (`Unde?...`), dată (`Când?...`) și număr de persoane (`Câți?...`), hartă/previzualizare, filtre laterale (Hotel, Apartament, Parcare, Piscină, 4 stele, WiFi Gratis, Parcare privată, Balcon, Aer condiționat, Parc, Zonă pentru copii, Cu animale) și carduri de oferte (ex. *Brașov Retreat*, *Romaly apartament*, *Hotel decebal*) cu butonul **Select data**[cite: 3].
