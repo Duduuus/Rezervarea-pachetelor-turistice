@@ -18,7 +18,7 @@ Prototip interactiv în Figma pentru aplicația desktop **„Rezervarea pachetel
 4. **4.0 Controlul versiunilor** — structura repository-ului, commit-uri succesive și `README.md`.
 
 ## Capturi de ecran
-![Flow 1 - Rezervare-Turism-Desktop](figma/flow-1.png)(Captură de ecran 2026-12-28 131903.png)
+![Flow 1 - Rezervare-Turism-Desktop](Captur%C4%83%20de%20ecran%202026-12-28%20131903.png)
 
 ## Structura repository-ului
 - `docs/` — documentația tehnică
